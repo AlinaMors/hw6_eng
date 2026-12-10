@@ -1,0 +1,25 @@
+{
+  "validated_against_run_id": "20261210-201851-450965",
+  "export_rows": 3713,
+  "distinct_areas": 108,
+  "configured_regions": [
+    "Москва",
+    "Санкт-Петербург",
+    "Новосибирск"
+  ],
+  "regional_counts": {
+    "Москва": 1735,
+    "Санкт-Петербург": 581,
+    "Новосибирск": 138
+  },
+  "rows_in_configured_regions": 2454,
+  "rows_outside_configured_regions": 1259,
+  "all_exported_stack_counts_match": true,
+  "config_min_salary_n": 10,
+  "hw6_initial_threshold": 30,
+  "hw6_new_threshold": 10,
+  "variant_scope": "All mobile-platform developer vacancies; regional analysis is a separate HW3 stage.",
+  "regional_analysis_scope": "The three configured cities are retained for the separate regional comparison; they are not used to filter global skill-stack counts.",
+  "interpretation": "The HW3 task specifies variant filtering first and a separate regional-analysis stage. The supplied selected_vacancies.csv contains the full 3,713-row variant export, and every stack count matches that full export. Of those rows, 2,454 are in the three selected cities and 1,259 are elsewhere. Applying the city list to the global HW3/HW6 stack comparison would change its population and break the supplied reference.",
+  "evidence_run_id": "20261210-201851-450965"
+}

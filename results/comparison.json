@@ -1,0 +1,914 @@
+[
+  {
+    "k": 1,
+    "unique": 1007,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 35,
+    "median10": 89,
+    "newly_visible": 54,
+    "spark_top10": [
+      [
+        "android"
+      ],
+      [
+        "kotlin"
+      ],
+      [
+        "ios"
+      ],
+      [
+        "git"
+      ],
+      [
+        "swift"
+      ],
+      [
+        "android sdk"
+      ],
+      [
+        "java"
+      ],
+      [
+        "flutter"
+      ],
+      [
+        "mvvm"
+      ],
+      [
+        "ооп"
+      ]
+    ],
+    "hw3_top10": [
+      [
+        "android"
+      ],
+      [
+        "kotlin"
+      ],
+      [
+        "ios"
+      ],
+      [
+        "git"
+      ],
+      [
+        "swift"
+      ],
+      [
+        "android sdk"
+      ],
+      [
+        "java"
+      ],
+      [
+        "flutter"
+      ],
+      [
+        "mvvm"
+      ],
+      [
+        "ооп"
+      ]
+    ],
+    "top10_equal": true,
+    "top10_ordered_equal": true,
+    "top10_rank_errors": 0,
+    "top10_frequency_errors": 0,
+    "top10_salary_errors": 0,
+    "top10_comparison": [
+      {
+        "rank": 1,
+        "spark_skills": [
+          "android"
+        ],
+        "hw3_skills": [
+          "android"
+        ],
+        "spark_frequency": 1163,
+        "hw3_frequency": 1163,
+        "spark_hw3_salary_n": 363,
+        "hw3_salary_n": 363,
+        "spark_hw3_median": 160000.0,
+        "hw3_median": 160000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 2,
+        "spark_skills": [
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "kotlin"
+        ],
+        "spark_frequency": 1066,
+        "hw3_frequency": 1066,
+        "spark_hw3_salary_n": 256,
+        "hw3_salary_n": 256,
+        "spark_hw3_median": 190000.0,
+        "hw3_median": 190000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 3,
+        "spark_skills": [
+          "ios"
+        ],
+        "hw3_skills": [
+          "ios"
+        ],
+        "spark_frequency": 890,
+        "hw3_frequency": 890,
+        "spark_hw3_salary_n": 293,
+        "hw3_salary_n": 293,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 4,
+        "spark_skills": [
+          "git"
+        ],
+        "hw3_skills": [
+          "git"
+        ],
+        "spark_frequency": 817,
+        "hw3_frequency": 817,
+        "spark_hw3_salary_n": 291,
+        "hw3_salary_n": 291,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 5,
+        "spark_skills": [
+          "swift"
+        ],
+        "hw3_skills": [
+          "swift"
+        ],
+        "spark_frequency": 704,
+        "hw3_frequency": 704,
+        "spark_hw3_salary_n": 177,
+        "hw3_salary_n": 177,
+        "spark_hw3_median": 170000.0,
+        "hw3_median": 170000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 6,
+        "spark_skills": [
+          "android sdk"
+        ],
+        "hw3_skills": [
+          "android sdk"
+        ],
+        "spark_frequency": 605,
+        "hw3_frequency": 605,
+        "spark_hw3_salary_n": 151,
+        "hw3_salary_n": 151,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 7,
+        "spark_skills": [
+          "java"
+        ],
+        "hw3_skills": [
+          "java"
+        ],
+        "spark_frequency": 595,
+        "hw3_frequency": 595,
+        "spark_hw3_salary_n": 164,
+        "hw3_salary_n": 164,
+        "spark_hw3_median": 160000.0,
+        "hw3_median": 160000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 8,
+        "spark_skills": [
+          "flutter"
+        ],
+        "hw3_skills": [
+          "flutter"
+        ],
+        "spark_frequency": 441,
+        "hw3_frequency": 441,
+        "spark_hw3_salary_n": 171,
+        "hw3_salary_n": 171,
+        "spark_hw3_median": 135000.0,
+        "hw3_median": 135000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 9,
+        "spark_skills": [
+          "mvvm"
+        ],
+        "hw3_skills": [
+          "mvvm"
+        ],
+        "spark_frequency": 332,
+        "hw3_frequency": 332,
+        "spark_hw3_salary_n": 84,
+        "hw3_salary_n": 84,
+        "spark_hw3_median": 132500.0,
+        "hw3_median": 132500.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 10,
+        "spark_skills": [
+          "ооп"
+        ],
+        "hw3_skills": [
+          "ооп"
+        ],
+        "spark_frequency": 307,
+        "hw3_frequency": 307,
+        "spark_hw3_salary_n": 120,
+        "hw3_salary_n": 120,
+        "spark_hw3_median": 145000.0,
+        "hw3_median": 145000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      }
+    ],
+    "top10_boundary_tie": false,
+    "spark_only_top10": [],
+    "hw3_only_top10": []
+  },
+  {
+    "k": 2,
+    "unique": 11950,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 78,
+    "median10": 358,
+    "newly_visible": 280,
+    "spark_top10": [
+      [
+        "android",
+        "kotlin"
+      ],
+      [
+        "ios",
+        "swift"
+      ],
+      [
+        "android sdk",
+        "kotlin"
+      ],
+      [
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk"
+      ],
+      [
+        "android",
+        "java"
+      ],
+      [
+        "android",
+        "git"
+      ],
+      [
+        "android sdk",
+        "java"
+      ],
+      [
+        "git",
+        "kotlin"
+      ],
+      [
+        "dart",
+        "flutter"
+      ]
+    ],
+    "hw3_top10": [
+      [
+        "android",
+        "kotlin"
+      ],
+      [
+        "ios",
+        "swift"
+      ],
+      [
+        "android sdk",
+        "kotlin"
+      ],
+      [
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk"
+      ],
+      [
+        "android",
+        "java"
+      ],
+      [
+        "android",
+        "git"
+      ],
+      [
+        "android sdk",
+        "java"
+      ],
+      [
+        "git",
+        "kotlin"
+      ],
+      [
+        "dart",
+        "flutter"
+      ]
+    ],
+    "top10_equal": true,
+    "top10_ordered_equal": true,
+    "top10_rank_errors": 0,
+    "top10_frequency_errors": 0,
+    "top10_salary_errors": 0,
+    "top10_comparison": [
+      {
+        "rank": 1,
+        "spark_skills": [
+          "android",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android",
+          "kotlin"
+        ],
+        "spark_frequency": 777,
+        "hw3_frequency": 777,
+        "spark_hw3_salary_n": 201,
+        "hw3_salary_n": 201,
+        "spark_hw3_median": 190000.0,
+        "hw3_median": 190000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 2,
+        "spark_skills": [
+          "ios",
+          "swift"
+        ],
+        "hw3_skills": [
+          "ios",
+          "swift"
+        ],
+        "spark_frequency": 553,
+        "hw3_frequency": 553,
+        "spark_hw3_salary_n": 139,
+        "hw3_salary_n": 139,
+        "spark_hw3_median": 175000.0,
+        "hw3_median": 175000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 3,
+        "spark_skills": [
+          "android sdk",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android sdk",
+          "kotlin"
+        ],
+        "spark_frequency": 510,
+        "hw3_frequency": 510,
+        "spark_hw3_salary_n": 116,
+        "hw3_salary_n": 116,
+        "spark_hw3_median": 170000.0,
+        "hw3_median": 170000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 4,
+        "spark_skills": [
+          "java",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "java",
+          "kotlin"
+        ],
+        "spark_frequency": 492,
+        "hw3_frequency": 492,
+        "spark_hw3_salary_n": 128,
+        "hw3_salary_n": 128,
+        "spark_hw3_median": 165000.0,
+        "hw3_median": 165000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 5,
+        "spark_skills": [
+          "android",
+          "android sdk"
+        ],
+        "hw3_skills": [
+          "android",
+          "android sdk"
+        ],
+        "spark_frequency": 454,
+        "hw3_frequency": 454,
+        "spark_hw3_salary_n": 115,
+        "hw3_salary_n": 115,
+        "spark_hw3_median": 170000.0,
+        "hw3_median": 170000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 6,
+        "spark_skills": [
+          "android",
+          "java"
+        ],
+        "hw3_skills": [
+          "android",
+          "java"
+        ],
+        "spark_frequency": 410,
+        "hw3_frequency": 410,
+        "spark_hw3_salary_n": 128,
+        "hw3_salary_n": 128,
+        "spark_hw3_median": 175000.0,
+        "hw3_median": 175000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 7,
+        "spark_skills": [
+          "android",
+          "git"
+        ],
+        "hw3_skills": [
+          "android",
+          "git"
+        ],
+        "spark_frequency": 365,
+        "hw3_frequency": 365,
+        "spark_hw3_salary_n": 132,
+        "hw3_salary_n": 132,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 8,
+        "spark_skills": [
+          "android sdk",
+          "java"
+        ],
+        "hw3_skills": [
+          "android sdk",
+          "java"
+        ],
+        "spark_frequency": 330,
+        "hw3_frequency": 330,
+        "spark_hw3_salary_n": 81,
+        "hw3_salary_n": 81,
+        "spark_hw3_median": 160000.0,
+        "hw3_median": 160000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 9,
+        "spark_skills": [
+          "git",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "git",
+          "kotlin"
+        ],
+        "spark_frequency": 302,
+        "hw3_frequency": 302,
+        "spark_hw3_salary_n": 93,
+        "hw3_salary_n": 93,
+        "spark_hw3_median": 160000.0,
+        "hw3_median": 160000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 10,
+        "spark_skills": [
+          "dart",
+          "flutter"
+        ],
+        "hw3_skills": [
+          "dart",
+          "flutter"
+        ],
+        "spark_frequency": 289,
+        "hw3_frequency": 289,
+        "spark_hw3_salary_n": 120,
+        "hw3_salary_n": 120,
+        "spark_hw3_median": 135000.0,
+        "hw3_median": 135000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      }
+    ],
+    "top10_boundary_tie": false,
+    "spark_only_top10": [],
+    "hw3_only_top10": []
+  },
+  {
+    "k": 3,
+    "unique": 59871,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 49,
+    "median10": 429,
+    "newly_visible": 380,
+    "spark_top10": [
+      [
+        "android",
+        "android sdk",
+        "kotlin"
+      ],
+      [
+        "android",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android sdk",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk",
+        "java"
+      ],
+      [
+        "android",
+        "git",
+        "kotlin"
+      ],
+      [
+        "android sdk",
+        "git",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk",
+        "git"
+      ],
+      [
+        "git",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "flutter",
+        "ios"
+      ],
+      [
+        "android",
+        "kotlin",
+        "mvvm"
+      ]
+    ],
+    "hw3_top10": [
+      [
+        "android",
+        "android sdk",
+        "kotlin"
+      ],
+      [
+        "android",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android sdk",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk",
+        "java"
+      ],
+      [
+        "android",
+        "git",
+        "kotlin"
+      ],
+      [
+        "android sdk",
+        "git",
+        "kotlin"
+      ],
+      [
+        "android",
+        "android sdk",
+        "git"
+      ],
+      [
+        "git",
+        "java",
+        "kotlin"
+      ],
+      [
+        "android",
+        "flutter",
+        "ios"
+      ],
+      [
+        "android",
+        "kotlin",
+        "mvvm"
+      ]
+    ],
+    "top10_equal": true,
+    "top10_ordered_equal": true,
+    "top10_rank_errors": 0,
+    "top10_frequency_errors": 0,
+    "top10_salary_errors": 0,
+    "top10_comparison": [
+      {
+        "rank": 1,
+        "spark_skills": [
+          "android",
+          "android sdk",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android",
+          "android sdk",
+          "kotlin"
+        ],
+        "spark_frequency": 388,
+        "hw3_frequency": 388,
+        "spark_hw3_salary_n": 93,
+        "hw3_salary_n": 93,
+        "spark_hw3_median": 170000.0,
+        "hw3_median": 170000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 2,
+        "spark_skills": [
+          "android",
+          "java",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android",
+          "java",
+          "kotlin"
+        ],
+        "spark_frequency": 358,
+        "hw3_frequency": 358,
+        "spark_hw3_salary_n": 105,
+        "hw3_salary_n": 105,
+        "spark_hw3_median": 180000.0,
+        "hw3_median": 180000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 3,
+        "spark_skills": [
+          "android sdk",
+          "java",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android sdk",
+          "java",
+          "kotlin"
+        ],
+        "spark_frequency": 286,
+        "hw3_frequency": 286,
+        "spark_hw3_salary_n": 63,
+        "hw3_salary_n": 63,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 4,
+        "spark_skills": [
+          "android",
+          "android sdk",
+          "java"
+        ],
+        "hw3_skills": [
+          "android",
+          "android sdk",
+          "java"
+        ],
+        "spark_frequency": 250,
+        "hw3_frequency": 250,
+        "spark_hw3_salary_n": 65,
+        "hw3_salary_n": 65,
+        "spark_hw3_median": 180000.0,
+        "hw3_median": 180000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 5,
+        "spark_skills": [
+          "android",
+          "git",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android",
+          "git",
+          "kotlin"
+        ],
+        "spark_frequency": 229,
+        "hw3_frequency": 229,
+        "spark_hw3_salary_n": 69,
+        "hw3_salary_n": 69,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 6,
+        "spark_skills": [
+          "android sdk",
+          "git",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "android sdk",
+          "git",
+          "kotlin"
+        ],
+        "spark_frequency": 183,
+        "hw3_frequency": 183,
+        "spark_hw3_salary_n": 44,
+        "hw3_salary_n": 44,
+        "spark_hw3_median": 197500.0,
+        "hw3_median": 197500.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 7,
+        "spark_skills": [
+          "android",
+          "android sdk",
+          "git"
+        ],
+        "hw3_skills": [
+          "android",
+          "android sdk",
+          "git"
+        ],
+        "spark_frequency": 177,
+        "hw3_frequency": 177,
+        "spark_hw3_salary_n": 43,
+        "hw3_salary_n": 43,
+        "spark_hw3_median": 180000.0,
+        "hw3_median": 180000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 8,
+        "spark_skills": [
+          "git",
+          "java",
+          "kotlin"
+        ],
+        "hw3_skills": [
+          "git",
+          "java",
+          "kotlin"
+        ],
+        "spark_frequency": 165,
+        "hw3_frequency": 165,
+        "spark_hw3_salary_n": 61,
+        "hw3_salary_n": 61,
+        "spark_hw3_median": 160000.0,
+        "hw3_median": 160000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 9,
+        "spark_skills": [
+          "android",
+          "flutter",
+          "ios"
+        ],
+        "hw3_skills": [
+          "android",
+          "flutter",
+          "ios"
+        ],
+        "spark_frequency": 159,
+        "hw3_frequency": 159,
+        "spark_hw3_salary_n": 80,
+        "hw3_salary_n": 80,
+        "spark_hw3_median": 135000.0,
+        "hw3_median": 135000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      },
+      {
+        "rank": 10,
+        "spark_skills": [
+          "android",
+          "kotlin",
+          "mvvm"
+        ],
+        "hw3_skills": [
+          "android",
+          "kotlin",
+          "mvvm"
+        ],
+        "spark_frequency": 159,
+        "hw3_frequency": 159,
+        "spark_hw3_salary_n": 40,
+        "hw3_salary_n": 40,
+        "spark_hw3_median": 150000.0,
+        "hw3_median": 150000.0,
+        "rank_match": true,
+        "frequency_match": true,
+        "salary_match": true
+      }
+    ],
+    "top10_boundary_tie": false,
+    "spark_only_top10": [],
+    "hw3_only_top10": []
+  }
+]

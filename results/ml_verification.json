@@ -1,0 +1,25 @@
+{
+  "run_id": "20261210-201851-450965",
+  "verified": true,
+  "prediction_rows": 78281,
+  "confusion_matrix": [
+    [
+      76584,
+      466
+    ],
+    [
+      87,
+      1144
+    ]
+  ],
+  "metrics_recomputed_from_saved_predictions": {
+    "accuracy": 0.9929357059822945,
+    "precision": 0.7105590062111802,
+    "recall": 0.9293257514216084,
+    "f1": 0.8053502287926786,
+    "area_under_roc": 0.9949685261399253,
+    "area_under_pr": 0.9222822788742447
+  },
+  "model_reload": true,
+  "preprocessing_reload": true
+}

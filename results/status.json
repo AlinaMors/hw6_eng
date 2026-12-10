@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "source": "restored Iceberg Bronze",
+  "source_sha256": null,
+  "run_id": "20261210-201851-450965",
+  "run_directory": "runs/20261210-201851-450965",
+  "rub_only": false,
+  "skip_ml": false,
+  "source_bronze_run": "20261208-015827-412790",
+  "source_bronze_snapshot": 686749427986817515,
+  "source_bronze_rows": 229388,
+  "source_archive_sha256": "998bf64c4932e9ae6305ed00dffeda485b9db163e02af8d64911b1c9958dd6ab",
+  "archive": "runs/20261210-201851-450965/iceberg_tables.zip",
+  "archive_bytes": 204059068,
+  "archive_sha256": "1400d49be80e4e12bc3f52e27c044925c0c621c106c60cf3dbce4574aef512ec",
+  "full_variant": true,
+  "ml_training_completed": true,
+  "rows": 229388,
+  "selected": 3713
+}

@@ -1,0 +1,22 @@
+{
+  "labels": [
+    "other",
+    "mobile_development"
+  ],
+  "rows_are_actual_classes": true,
+  "columns_are_predicted_classes": true,
+  "matrix": [
+    [
+      76584,
+      466
+    ],
+    [
+      87,
+      1144
+    ]
+  ],
+  "tn": 76584,
+  "fp": 466,
+  "fn": 87,
+  "tp": 1144
+}

@@ -1,0 +1,28 @@
+{
+  "selected": 3713,
+  "missing_required": 0,
+  "invalid_publication_date": 0,
+  "invalid_skills": 0,
+  "invalid_salary_bounds": 0,
+  "salary_outside_range": 3,
+  "salary_missing_currency_or_gross": 0,
+  "source_empty_skill_tokens": 970,
+  "source_duplicate_skill_tokens": 10,
+  "source_noncanonical_skill_tokens": 14857,
+  "source_rows_with_skill_anomalies": 3706,
+  "selected_without_skills": 970,
+  "salary_hw3_n": 973,
+  "salary_net_n": 1336,
+  "with_skills": 2743,
+  "duplicate_ids": 0,
+  "quality_checks_executed": [
+    "missing_required",
+    "invalid_publication_date",
+    "invalid_skills",
+    "invalid_salary_bounds",
+    "salary_outside_range",
+    "salary_missing_currency_or_gross",
+    "duplicate_ids"
+  ],
+  "quality_aggregation_rows": 3713
+}
